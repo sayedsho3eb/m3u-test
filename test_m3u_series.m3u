@@ -1,13 +1,22 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="live.hls.1" tvg-name="Mux Test Stream" group-title="Live Channels",Mux Test Stream
+#EXTINF:-1 tvg-id="live.1" tvg-name="Mux Test Stream" group-title="Live Channels",Mux Test Stream
 https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
 
-#EXTINF:-1 tvg-id="live.hls.2" tvg-name="Sintel HLS Stream" group-title="Live Channels",Sintel HLS Stream
+#EXTINF:-1 tvg-id="live.2" tvg-name="Sintel HLS Stream" group-title="Live Channels",Sintel HLS Stream
 https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8
 
-#EXTINF:-1 tvg-id="live.slow.test" tvg-name="Slow / Broken Channel Test" group-title="Live Channels",Slow / Broken Channel Test
+#EXTINF:-1 tvg-id="live.3" tvg-name="Tears of Steel HLS" group-title="Live Channels",Tears of Steel HLS
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+
+#EXTINF:-1 tvg-id="live.4" tvg-name="Apple BipBop Stream" group-title="Live Channels",Apple BipBop Stream
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+
+#EXTINF:-1 tvg-id="live.slow" tvg-name="Slow Stream Timeout Test" group-title="Live Channels",Slow Stream Timeout Test
 https://httpbin.org/delay/120
+
+#EXTINF:-1 tvg-id="live.error" tvg-name="Invalid Stream 404 Test" group-title="Live Channels",Invalid Stream 404 Test
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/non_existent_video_404.mp4
 
 #EXTINF:-1 tvg-id="movie.1" tvg-name="Big Buck Bunny" group-title="Movies",Big Buck Bunny (2008)
 https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
@@ -18,6 +27,27 @@ https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream
 #EXTINF:-1 tvg-id="movie.3" tvg-name="For Bigger Blazes" group-title="Movies",For Bigger Blazes
 https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4
 
+#EXTINF:-1 tvg-id="movie.4" tvg-name="For Bigger Escapes" group-title="Movies",For Bigger Escapes
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4
+
+#EXTINF:-1 tvg-id="movie.5" tvg-name="For Bigger Fun" group-title="Movies",For Bigger Fun
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4
+
+#EXTINF:-1 tvg-id="movie.6" tvg-name="For Bigger Joy" group-title="Movies",For Bigger Joy
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoy.mp4
+
+#EXTINF:-1 tvg-id="movie.7" tvg-name="For Bigger Meltdowns" group-title="Movies",For Bigger Meltdowns
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4
+
+#EXTINF:-1 tvg-id="movie.8" tvg-name="Sintel" group-title="Movies",Sintel (2010)
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4
+
+#EXTINF:-1 tvg-id="movie.9" tvg-name="Tears of Steel" group-title="Movies",Tears of Steel (2012)
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4
+
+#EXTINF:-1 tvg-id="movie.10" tvg-name="Subaru Outback" group-title="Movies",Subaru Outback On Street And Dirt
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4
+
 #EXTINF:-1 tvg-id="series.alpha.s01e01" tvg-name="Project Alpha S01E01" group-title="Series",Project Alpha S01E01 - Pilot
 https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4
 
@@ -27,4 +57,32 @@ https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.m
 #EXTINF:-1 tvg-id="series.alpha.s01e03" tvg-name="Project Alpha S01E03" group-title="Series",Project Alpha S01E03 - Final Signal
 https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoy.mp4
 
-#EXTINF:-1 tvg-id="series.alpha.s02e01" tvg-name="Project Alpha S02E01" group-title="Series",Project Alpha S02E
+#EXTINF:-1 tvg-id="series.alpha.s02e01" tvg-name="Project Alpha S02E01" group-title="Series",Project Alpha S02E01 - New Horizon
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4
+
+#EXTINF:-1 tvg-id="series.alpha.s02e02" tvg-name="Project Alpha S02E02" group-title="Series",Project Alpha S02E02 - Echoes
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4
+
+#EXTINF:-1 tvg-id="series.beta.s01e01" tvg-name="Desert Horizon S01E01" group-title="Series",Desert Horizon S01E01 - First Light
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4
+
+#EXTINF:-1 tvg-id="series.beta.s01e02" tvg-name="Desert Horizon S01E02" group-title="Series",Desert Horizon S01E02 - Mirage
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4
+
+#EXTINF:-1 tvg-id="series.beta.s01e03" tvg-name="Desert Horizon S01E03" group-title="Series",Desert Horizon S01E03 - Nightfall
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WeAreGoingOnBullrun.mp4
+
+#EXTINF:-1 tvg-id="series.gamma.s01e01" tvg-name="Midnight Code S01E01" group-title="Series",Midnight Code S01E01 - Breach
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4
+
+#EXTINF:-1 tvg-id="series.gamma.s01e02" tvg-name="Midnight Code S01E02" group-title="Series",Midnight Code S01E02 - Trace
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4
+
+#EXTINF:-1 tvg-id="series.gamma.s02e01" tvg-name="Midnight Code S02E01" group-title="Series",Midnight Code S02E01 - Zero Day
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
+
+#EXTINF:-1 tvg-id="series.delta.s01e01" tvg-name="Oceanic Tales S01E01" group-title="Series",Oceanic Tales S01E01 - Tide
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4
+
+#EXTINF:-1 tvg-id="series.delta.s01e02" tvg-name="Oceanic Tales S01E02" group-title="Series",Oceanic Tales S01E02 - Current
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4
