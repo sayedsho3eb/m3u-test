@@ -1,15 +1,30 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="live.1" tvg-name="Test Live Channel" group-title="Live",Test Live Channel
+
+#EXTINF:-1 tvg-id="live.hls.1" tvg-name="Mux Test Stream" group-title="Live Channels",Mux Test Stream
 https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+
+#EXTINF:-1 tvg-id="live.hls.2" tvg-name="Sintel HLS Stream" group-title="Live Channels",Sintel HLS Stream
+https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8
+
+#EXTINF:-1 tvg-id="live.slow.test" tvg-name="Slow / Broken Channel Test" group-title="Live Channels",Slow / Broken Channel Test
+https://httpbin.org/delay/120
 
 #EXTINF:-1 tvg-id="movie.1" tvg-name="Big Buck Bunny" group-title="Movies",Big Buck Bunny (2008)
 https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
 
-#EXTINF:-1 tvg-id="series.1.s01e01" tvg-name="Sample Show S01E01" group-title="Series",Sample Show S01E01
+#EXTINF:-1 tvg-id="movie.2" tvg-name="Elephants Dream" group-title="Movies",Elephants Dream (2006)
 https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4
 
-#EXTINF:-1 tvg-id="series.1.s01e02" tvg-name="Sample Show S01E02" group-title="Series",Sample Show S01E02
+#EXTINF:-1 tvg-id="movie.3" tvg-name="For Bigger Blazes" group-title="Movies",For Bigger Blazes
 https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4
 
-#EXTINF:-1 tvg-id="series.1.s02e01" tvg-name="Sample Show S02E01" group-title="Series",Sample Show S02E01
+#EXTINF:-1 tvg-id="series.alpha.s01e01" tvg-name="Project Alpha S01E01" group-title="Series",Project Alpha S01E01 - Pilot
 https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4
+
+#EXTINF:-1 tvg-id="series.alpha.s01e02" tvg-name="Project Alpha S01E02" group-title="Series",Project Alpha S01E02 - Deep Dive
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4
+
+#EXTINF:-1 tvg-id="series.alpha.s01e03" tvg-name="Project Alpha S01E03" group-title="Series",Project Alpha S01E03 - Final Signal
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoy.mp4
+
+#EXTINF:-1 tvg-id="series.alpha.s02e01" tvg-name="Project Alpha S02E01" group-title="Series",Project Alpha S02E
