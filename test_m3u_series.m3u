@@ -78,11 +78,4 @@ https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlaze
 #EXTINF:-1 tvg-id="series.gamma.s01e02" tvg-name="Midnight Code S01E02" group-title="Series",Midnight Code S01E02 - Trace
 https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4
 
-#EXTINF:-1 tvg-id="series.gamma.s02e01" tvg-name="Midnight Code S02E01" group-title="Series",Midnight Code S02E01 - Zero Day
-https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
-
-#EXTINF:-1 tvg-id="series.delta.s01e01" tvg-name="Oceanic Tales S01E01" group-title="Series",Oceanic Tales S01E01 - Tide
-https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4
-
-#EXTINF:-1 tvg-id="series.delta.s01e02" tvg-name="Oceanic Tales S01E02" group-title="Series",Oceanic Tales S01E02 - Current
-https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4
+#EXTINF:-1 tvg-id="series.gamma.s02e01" tvg-name="Midnight Code
